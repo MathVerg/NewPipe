@@ -114,8 +114,9 @@ public final class ExtractorHelper {
     public static Single<StreamInfo> getStreamInfo(final int serviceId, final String url,
                                                    final boolean forceLoad) {
         checkServiceId(serviceId);
-        return checkCache(forceLoad, serviceId, url, InfoCache.Type.STREAM,
-                Single.fromCallable(() -> StreamInfo.getInfo(NewPipe.getService(serviceId), url)));
+        final String actual_url = Restriction.maybeAcceptUrl(url);
+        return checkCache(forceLoad, serviceId, actual_url, InfoCache.Type.STREAM,
+                Single.fromCallable(() -> StreamInfo.getInfo(NewPipe.getService(serviceId), actual_url)));
     }
 
     public static Single<ChannelInfo> getChannelInfo(final int serviceId, final String url,

@@ -1,3 +1,13 @@
+# My NewPipe fork
+
+Hi, this is my fork of the awesome NewPipe app, with some patches very specific to my personal use. The changes are not user-friendly at all, I would not recommend using this fork, rather use the [original NewPipe](https://github.com/TeamNewPipe/NewPipe).
+
+The only change implemented so far is preventing the user from **launching new videos** at specific times in the day.
+I did this because I find the usual app timers inefficient, because way too frustrating.
+I want to be able to finish the video I was watching while having dinner, but not spend my entire evening watching videos, hence the change.
+The time periods where launch is forbidden are hardcoded and not available in the app setting, this is on purpose: to change them, you really need to rebuild the app, no easy bypass.
+
+
 <p align="center"><a href="https://newpipe.net"><img src="/assets/new_pipe_icon_5.png" width="150"></a></p> 
 <h2 align="center"><b>NewPipe</b></h2>
 <h4 align="center">A libre lightweight streaming front-end for Android.</h4>
